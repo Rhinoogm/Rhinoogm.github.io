@@ -6,7 +6,7 @@ Kyeongmin Kim (김경민) is a Robotics & Physical AI Software Engineer at Samsu
 In graduate school he built a powered lower-limb prosthesis end to end: detailed actuator design, hardware, PCB and controller design, drive software, impedance control, and sim-to-real validation. At LIG Nex1 he developed software for deployed defense systems. At Samsung Electronics he worked on deep learning-based image and video processing for smartphones — on-device AI and real-time camera systems under compute and latency constraints. He now brings control and learning together in robotics: learning-based control policies that stay robust to physical uncertainty, latency, and limited compute.
 
 ## Research interests
-Sim-to-real transfer and dynamics adaptation, robust and adaptive robot control, robot learning for contact-rich manipulation, safe physical human-robot interaction, learning-based impedance control, series elastic actuators (RFSEA), deep learning, on-device AI, Isaac Sim / Isaac Lab, MuJoCo, ROS 2, real-time systems.
+Sim-to-real transfer and dynamics adaptation, robust and adaptive robot control, robot learning, safe physical human-robot interaction, learning-based impedance control, series elastic actuators (RFSEA), deep learning, on-device AI, Isaac Sim / Isaac Lab, MuJoCo, ROS 2, real-time systems.
 
 ## Publication
 Kyeongmin Kim and Young Sam Lee, "Implementation of Mass-Independent Impedance Control for RFSEA Using a Linkage Arm," IEEE Access, vol. 7, pp. 104823-104832, 2019. DOI: 10.1109/ACCESS.2019.2932091
