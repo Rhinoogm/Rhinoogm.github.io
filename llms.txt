@@ -1,20 +1,20 @@
 # Kyeongmin Kim
 
-Kyeongmin Kim (김경민) is a Robotics & Physical AI Software Engineer at Samsung Electronics in Seoul, South Korea.
+Kyeongmin Kim (김경민) is a Robotics & Physical AI Software Engineer at Samsung Electronics in Seoul, South Korea. Bridging control and learning for real-world robotics: robot learning, control, and sim-to-real transfer.
 
 ## Background
-In graduate school he built a powered prosthesis end to end: detailed actuator design, hardware design, PCB and controller design, drive software, impedance control, and sim-to-real validation. He has deployed real-world systems including missiles (LIG Nex1) and worked on on-device vision AI (Samsung Electronics). His strength is fusing hardware, control, AI, and software into physical systems that work in the real world; software is one tool among many.
+In graduate school he built a powered lower-limb prosthesis end to end: detailed actuator design, hardware, PCB and controller design, drive software, impedance control, and sim-to-real validation. At LIG Nex1 he developed software for deployed defense systems. At Samsung Electronics he worked on deep learning-based image and video processing for smartphones — on-device AI and real-time camera systems under compute and latency constraints. He now brings control and learning together in robotics: learning-based control policies that stay robust to physical uncertainty, latency, and limited compute.
 
 ## Research interests
-Sim-to-real transfer, reinforcement learning, imitation learning, robot control, impedance control, series elastic actuators (RFSEA), Isaac Sim / Isaac Lab, MuJoCo, ROS 2, real-time systems.
+Learning-based control, robot learning, sim-to-real transfer, reinforcement learning, imitation learning, impedance control, series elastic actuators (RFSEA), deep learning, on-device AI, image and video processing, mobile imaging, Isaac Sim / Isaac Lab, MuJoCo, ROS 2, real-time systems.
 
 ## Publication
 Kyeongmin Kim and Young Sam Lee, "Implementation of Mass-Independent Impedance Control for RFSEA Using a Linkage Arm," IEEE Access, vol. 7, pp. 104823-104832, 2019. DOI: 10.1109/ACCESS.2019.2932091
 
 ## Experience
 - Samsung Electronics — Robotics & Physical AI Software Engineer (2026-present)
-- Samsung Electronics — On-device vision/camera and real-time systems (2022-2026)
-- LIG Nex1 — Software Engineer (2020-2022)
+- Samsung Electronics — Mobile Imaging & On-Device AI: deep learning for image and video processing (2022-2026)
+- LIG Nex1 — Defense Systems Software Engineer (2020-2022)
 
 ## Education
 - Inha University — M.S., Electrical Engineering (2018-2020)
