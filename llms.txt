@@ -1,0 +1,26 @@
+# Kyeongmin Kim
+
+Kyeongmin Kim (김경민) is a Robotics & Physical AI Software Engineer at Samsung Electronics in Seoul, South Korea.
+
+## Research interests
+Sim-to-real transfer, reinforcement learning, imitation learning, robot control, impedance control, series elastic actuators (RFSEA), Isaac Sim / Isaac Lab, MuJoCo, ROS 2, real-time systems.
+
+## Publication
+Kyeongmin Kim and Young Sam Lee, "Implementation of Mass-Independent Impedance Control for RFSEA Using a Linkage Arm," IEEE Access, vol. 7, pp. 104823-104832, 2019. DOI: 10.1109/ACCESS.2019.2932091
+
+## Experience
+- Samsung Electronics — Robotics & Physical AI Software Engineer (2026-present)
+- Samsung Electronics — On-device vision/camera and real-time systems (2022-2026)
+- LIG Nex1 — Software Engineer (2020-2022)
+
+## Education
+- Inha University — M.S., Electrical Engineering (2018-2020)
+- Inha University — B.S., Electrical Engineering (2012-2018)
+
+## Profiles
+- LinkedIn: https://www.linkedin.com/in/kyeongmin-kim-3a95962a5/
+- Google Scholar: https://scholar.google.com/citations?user=mWVKCNgAAAAJ
+- ORCID: https://orcid.org/0000-0001-6934-4141
+- ResearchGate: https://www.researchgate.net/profile/Kyeongmin-Kim-23
+- Semantic Scholar: https://www.semanticscholar.org/author/Kyeongmin-Kim/2144369031
+- GitHub: https://github.com/Rhinoogm
